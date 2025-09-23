@@ -169,18 +169,26 @@ import matplotlib.pyplot as plt
 # titanic = sns.load_dataset("titanic")
 
 # For now, let’s assume titanic is loaded correctly
-ages = titanic['Age'].dropna()   # Kaggle CSV uses 'Age', seaborn dataset uses 'age'
+# ages = titanic['Age'].dropna()   # Kaggle CSV uses 'Age', seaborn dataset uses 'age'
 
-# Plot distribution
-plt.figure(figsize=(8,5))
-sns.histplot(ages, bins=30, kde=True, color="teal", edgecolor="black")
-plt.title("Distribution of Passenger Ages (Titanic Dataset)")
-plt.xlabel("Age")
-plt.ylabel("Frequency")
-plt.grid(axis='y', linestyle=':')
-plt.show()
+# # Plot distribution
+# plt.figure(figsize=(8,5))
+# sns.histplot(ages, bins=30, kde=True, color="teal", edgecolor="black")
+# plt.title("Distribution of Passenger Ages (Titanic Dataset)")
+# plt.xlabel("Age")
+# plt.ylabel("Frequency")
+# plt.grid(axis='y', linestyle=':')
+# plt.show()
 
-# Summary statistics + skewness
-print("Summary:\n", ages.describe())
-print("Skewness:", ages.skew())
-print("Its Working")
+# # Summary statistics + skewness
+# print("Summary:\n", ages.describe())
+# print("Skewness:", ages.skew())
+# print("Its Working")
+
+import numpy as np
+my_list = [1,2,3,4,5]
+my_list = np.array(my_list)
+print(my_list)
+
+
+
